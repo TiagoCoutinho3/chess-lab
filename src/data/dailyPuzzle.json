@@ -1,36 +1,65 @@
 {
   "current": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "puzzle": {
-      "fen": "1r3rk1/3b1pp1/p1p2b1p/P1P4q/1P1Np3/2Q1P1R1/1B3P1P/4K1R1 b - - 5 25",
+      "fen": "8/1pk3pp/3P4/pBP1rp2/8/r4P2/1R4PP/5K2 b - - 0 39",
       "moves": [
-        "h5d5",
-        "g3g7",
-        "g8h8",
-        "d4f5",
-        "f6c3",
-        "b2c3",
-        "f7f6",
-        "g7g6",
-        "d5f5",
-        "g6h6",
-        "f5h7",
-        "h6f6",
-        "f8f6",
-        "c3f6"
+        "c7d8",
+        "c5c6",
+        "b7c6",
+        "b5c6",
+        "d8c8",
+        "d6d7",
+        "c8c7",
+        "b2b7",
+        "c7c6",
+        "d7d8q",
+        "c6b7",
+        "d8d7"
       ],
-      "rating": 2511,
+      "rating": 1965,
       "themes": [
-        "crushing",
+        "advancedPawn",
+        "advantage",
         "deflection",
-        "kingsideAttack",
-        "middlegame",
-        "sacrifice",
+        "endgame",
+        "exposedKing",
+        "promotion",
         "veryLong"
       ]
     }
   },
   "history": [
+    {
+      "date": "2027-01-02",
+      "puzzle": {
+        "fen": "8/1pk3pp/3P4/pBP1rp2/8/r4P2/1R4PP/5K2 b - - 0 39",
+        "moves": [
+          "c7d8",
+          "c5c6",
+          "b7c6",
+          "b5c6",
+          "d8c8",
+          "d6d7",
+          "c8c7",
+          "b2b7",
+          "c7c6",
+          "d7d8q",
+          "c6b7",
+          "d8d7"
+        ],
+        "rating": 1965,
+        "themes": [
+          "advancedPawn",
+          "advantage",
+          "deflection",
+          "endgame",
+          "exposedKing",
+          "promotion",
+          "veryLong"
+        ]
+      }
+    },
     {
       "date": "2027-01-01",
       "puzzle": {
